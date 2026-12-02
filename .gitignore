@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+.venv/
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+
+# VS Code settings (optional)
+.vscode/
